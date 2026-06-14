@@ -102,6 +102,6 @@ npm install
 
 # 👩‍💻 Author
 
-Madhu
+Madhuri
 
 CodSoft Web Development Intern
